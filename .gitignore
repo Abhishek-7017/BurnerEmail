@@ -1,0 +1,44 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+
+# Publish
+publish/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# User secrets
+secrets.json
+
+# Coverage
+TestResults/
+coverage/
+
+# Generated files
+*.cache
+
+# Ignore AppSettings.Development.json
+BurnerEmail.Api/appsettings.Development.json
