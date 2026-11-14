@@ -35,6 +35,9 @@ public static class DependencyInjection
 
         services.AddTransient<IEncryptionService, AesEncryptionService>();
 
+        services.AddSingleton<IBurnerAddressGenerator, BurnerAddressGenerator>();
+        services.AddScoped<IBurnerAddressRepository,BurnerAddressRepository>();
+
         return services;
     }
 }
